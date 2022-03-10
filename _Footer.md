@@ -10,10 +10,10 @@ page_사대부고1
 #  참고자료
 
 * [위키피디아 정보](https://ko.wikipedia.org/wiki/%EC%A0%95%EB%B3%B4)
-* [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
+* [애니메이터](https://namu.wiki/w/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%ED%84%B0)
 * [곱창](https://namu.wiki/w/%EA%B3%B1%EC%B0%BD/)
-* [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
-* [SW 교육 포탈 EBS 이솦](https://www.ebssw.kr/)
+* [작가](https://namu.wiki/w/%EC%9E%91%EA%B0%80)
+* [태권도](https://namu.wiki/w/%ED%83%9C%EA%B6%8C%EB%8F%84)
 
 # 수업 자료들
 
