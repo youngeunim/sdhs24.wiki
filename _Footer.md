@@ -29,4 +29,4 @@ page_사대부고1
 
 * [그녀가 좋아하는 것](https://namu.wiki/w/%EA%B3%B1%EC%B0%BD)
 * [그녀가 좋아하는 것2](https://namu.wiki/w/%EA%B0%95%EC%95%84%EC%A7%80)
-*[그녀가 좋아하는 것3](https://namu.wiki/w/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)
+* [그녀가 좋아하는 것3](https://namu.wiki/w/%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98)
